@@ -1,1 +1,1 @@
-Welcome to the automatic-fortnight wiki!
+Welcome to the wiki!
